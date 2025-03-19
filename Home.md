@@ -13,7 +13,6 @@ This wiki is organized to help you quickly find the information you need:
 - Use the **sidebar navigation** to browse pages and components
 - Each page includes **cross-references** to related components
 - Component pages list all pages where they're used
-- Code examples and props are documented for developer reference
 
 ## Documentation Structure
 
