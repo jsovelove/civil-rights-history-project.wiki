@@ -113,14 +113,14 @@ const [playlistEnded, setPlaylistEnded] = useState(false);
    ```
 
 ## Components Used
-- [`[VideoPlayer](https://claude.ai/Components/VideoPlayer)`](/Components/VideoPlayer) - Displays the current video clip
-- [`[IntegratedTimeline](https://claude.ai/Components/IntegratedTimeline)`](/Components/IntegratedTimeline) - Shows a timeline of all clips in the playlist
-- [`[PlayerControls](https://claude.ai/Components/PlayerControls)`](/Components/PlayerControls) - Provides playback control buttons
-- [`[UpNextBox](https://claude.ai/Components/UpNextBox)`](/Components/UpNextBox) - Displays the upcoming keyword playlist
-- [`[ShuffleButton](https://claude.ai/Components/ShuffleButton)`](/Components/ShuffleButton) - Allows playlist shuffling
-- [`[ConfirmationModal](https://claude.ai/Components/ConfirmationModel)`](/Components/ConfirmationModel) - Confirms user actions
-- [`[MetadataPanel](https://claude.ai/Components/MetadataPanel)`](/Components/MetadataPanel) - Displays and allows editing of clip metadata
-- [`[RelatedClips](https://claude.ai/Components/RelatedClips)`](/Components/RelatedClips) - Shows related content based on keywords
+- [`[VideoPlayer]`](/Components/VideoPlayer) - Displays the current video clip
+- [`[IntegratedTimeline]`](/Components/IntegratedTimeline) - Shows a timeline of all clips in the playlist
+- [`[PlayerControls]`](/Components/PlayerControls) - Provides playback control buttons
+- [`[UpNextBox]`](/Components/UpNextBox) - Displays the upcoming keyword playlist
+- [`[ShuffleButton]`](/Components/ShuffleButton) - Allows playlist shuffling
+- [`[ConfirmationModal]`](/Components/ConfirmationModel) - Confirms user actions
+- [`[MetadataPanel]`](/Components/MetadataPanel) - Displays and allows editing of clip metadata
+- [`[RelatedClips]`](/Components/RelatedClips) - Shows related content based on keywords
 
 ## UI Sections
 
@@ -159,9 +159,9 @@ Shows additional clips related to the current keyword that can be added to the p
    Use the "Up Next" feature to discover new keywords and themes
 
 ## Related Pages
-- [[InterviewPlayer](https://claude.ai/Pages/InterviewPlayer)](/Pages/InterviewPlayer) - For viewing full interviews
-- [[ClipPlayer](https://claude.ai/Pages/ClipPlayer)](/Pages/ClipPlayer) - For viewing individual clips
-- [[ContentDirectory](https://claude.ai/Pages/ContentDirectory)](/Pages/ContentDirectory) - For browsing all available content
+- [[InterviewPlayer]](/Pages/InterviewPlayer) - For viewing full interviews
+- [[ClipPlayer]](/Pages/ClipPlayer) - For viewing individual clips
+- [[ContentDirectory]](/Pages/ContentDirectory) - For browsing all available content
 
 ## Technical Notes
 - Uses Firebase Firestore for data storage
