@@ -6,32 +6,41 @@ Welcome to the documentation for the Civil Rights History Project web applicatio
 
 The Civil Rights History Project is a React-based web application powered by Large Language Models (LLMs) for analyzing, exploring, and creating playlists from civil rights oral history interviews from the Library of Congress collection.
 
+## How To Use This Wiki
+
+This wiki is organized to help you quickly find the information you need:
+
+- Use the **sidebar navigation** to browse pages and components
+- Each page includes **cross-references** to related components
+- Component pages list all pages where they're used
+- Code examples and props are documented for developer reference
+
 ## Documentation Structure
 
 This documentation is organized into two main sections:
 
-### 1. Pages
+### 1. [Pages](Pages)
 
 Documentation for all the main application pages, including:
-* Home
-* InterviewPlayer
-* ClipPlayer
-* ContentDirectory
-* PlaylistBuilder
-* Visualization
-* TranscriptSummary
+* [Home](Pages-Home)
+* [InterviewPlayer](Pages-InterviewPlayer)
+* [ClipPlayer](Pages-ClipPlayer)
+* [ContentDirectory](Pages-ContentDirectory)
+* [PlaylistBuilder](Pages-PlaylistBuilder)
+* [Visualization](Pages-Visualization)
+* [TranscriptSummary](Pages-TranscriptSummary)
 
 Each page documentation includes its purpose, features, and usage patterns.
 
-### 2. Components
+### 2. [Components](Components)
 
 Documentation for the reusable components that make up the application, including:
-* Navigation components
-* Media player components
-* Directory components
-* Search components
-* Visualization components
-* Authentication components
+* [Navigation components](Components-Navigation)
+* [Media player components](Components-Media)
+* [Directory components](Components-Directory)
+* [Search components](Components-Search)
+* [Visualization components](Components-Visualization)
+* [Authentication components](Components-Auth)
 
 Each component documentation includes props, usage examples, and related components.
 
