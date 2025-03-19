@@ -1,5 +1,4 @@
 ### [Home](Home)
-
 ### Pages
 * [Pages Overview](Pages)
 * [Home Page](Pages-Home)
@@ -17,8 +16,3 @@
 * [Directory & Search](Components-Directory)
 * [Visualization](Components-Visualization)
 * [Authentication](Components-Auth)
-
-### Technical
-* [Technical Overview](Technical-Overview)
-* [Firebase Integration](Technical-Firebase)
-* [LLM Integration](Technical-LLM)
