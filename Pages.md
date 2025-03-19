@@ -1,5 +1,3 @@
-# Pages
-
 This section provides documentation for all the main application pages in the Civil Rights History Project. Each page serves a specific purpose in the user experience and workflow.
 
 ## Page Directory
