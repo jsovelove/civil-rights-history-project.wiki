@@ -22,17 +22,6 @@ const apiKey = import.meta.env.VITE_OPENAI_API_KEY;
 const baseURL = 'https://api.openai.com/v1';
 const defaultModel = 'gpt-4o-mini'; // More affordable model with good capabilities
 ```
-
-## Model Selection
-
-The application uses different OpenAI models based on the task requirements:
-
-- **GPT-4o-mini**: Default model for most transcript processing tasks, balancing cost and quality
-- **GPT-3.5-turbo**: Used for simpler tasks where maximum context isn't required
-- **GPT-4-turbo**: Available for complex analysis when higher accuracy is needed (optional)
-
-The model can be selected in the TranscriptSummary page via the PromptEditingNode.
-
 ## Core Functionality
 
 ### Transcript Processing Workflow
