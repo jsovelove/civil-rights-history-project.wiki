@@ -16,8 +16,8 @@ The platform leverages LLMs to automatically process interview transcripts, extr
 - [OpenAI API Integration](openai-integration): Implementation of LLM-powered transcript processing
 
 ### Components & Pages
-- [Component Documentation](component-documentation): Detailed documentation of all UI components
-- [Page Documentation](page-documentation): Documentation of all application pages and their relationships
+- [Component Documentation](components): Detailed documentation of all UI components
+- [Page Documentation](pages): Documentation of all application pages and their relationships
 - [Node System Documentation](node-system): Information about the flow diagram node system
 
 ### Development Guides
