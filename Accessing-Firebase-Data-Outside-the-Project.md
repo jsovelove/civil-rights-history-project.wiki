@@ -116,3 +116,105 @@ async function getInterview(interviewId) {
   }
 }
 ```
+### How the BubbleChart Component Gets Keywords
+
+The BubbleChart visualization in the Civil Rights History Project uses a similar approach to extract and process keywords. Here's the actual implementation from the BubbleChart component:
+
+```javascript
+/**
+ * Extract keywords from all interviews for visualization
+ * Based on the implementation in BubbleChart.jsx
+ */
+async function getKeywordsForVisualization() {
+  try {
+    // Object to store keyword counts
+    const keywordCounts = {};
+    
+    // Get all interviews
+    const interviewsSnapshot = await getDocs(collection(db, 'interviewSummaries'));
+    
+    // Process each interview's segments asynchronously
+    const fetchSubSummaries = interviewsSnapshot.docs.map(async (interviewDoc) => {
+      // Get the segments subcollection for this interview
+      const subSummariesRef = collection(
+        db, 
+        'interviewSummaries', 
+        interviewDoc.id, 
+        'subSummaries'
+      );
+      const subSummariesSnapshot = await getDocs(subSummariesRef);
+      
+      // Process each segment's keywords
+      subSummariesSnapshot.forEach((doc) => {
+        const subSummary = doc.data();
+        if (subSummary.keywords) {
+          // Split, normalize, and count each keyword
+          subSummary.keywords
+            .split(',')
+            .map((kw) => kw.trim().toLowerCase())
+            .forEach((keyword) => {
+              keywordCounts[keyword] = (keywordCounts[keyword] || 0) + 1;
+            });
+        }
+      });
+    });
+    
+    // Wait for all interview processing to complete
+    await Promise.all(fetchSubSummaries);
+    
+    // Filter out keywords with only 1 occurrence
+    const filteredKeywordCounts = Object.fromEntries(
+      Object.entries(keywordCounts).filter(([_, count]) => count > 1)
+    );
+    
+    // Transform into visualization-ready format
+    return {
+      name: 'keywords',
+      children: Object.entries(filteredKeywordCounts).map(([keyword, count]) => ({
+        name: keyword,
+        value: count,
+      })),
+    };
+  } catch (err) {
+    console.error('Error fetching keyword data:', err);
+    throw err;
+  }
+}
+
+// Example usage for data visualization:
+getKeywordsForVisualization().then(data => {
+  // Sort keywords by frequency and get top 20
+  const topKeywords = [...data.children]
+    .sort((a, b) => b.value - a.value)
+    .slice(0, 20);
+    
+  console.log("Top 20 keywords for visualization:");
+  topKeywords.forEach((item, index) => {
+    console.log(`${index + 1}. ${item.name}: ${item.value} occurrences`);
+  });
+  
+  // Data is now ready for visualization with d3.js or other libraries
+  // In the BubbleChart component, this data is used with d3-hierarchy:
+  //
+  // const root = hierarchy(data)
+  //   .sum((d) => d.value)
+  //   .sort((a, b) => b.value - a.value);
+});
+```
+
+This implementation:
+
+1. Queries all interviews from the 'interviewSummaries' collection
+2. For each interview, retrieves all segments from its 'subSummaries' subcollection
+3. Processes each keyword from the comma-separated list in each segment
+4. Maintains a count of each keyword's frequency
+5. Filters out keywords with only one occurrence (to reduce noise)
+6. Returns the data in a hierarchical structure ready for visualization
+
+The BubbleChart component then adds additional processing to:
+- Allow interactive filtering by keyword count thresholds
+- Support searching within keywords
+- Limit visualization to top N keywords with an "Others" category
+- Apply color scales based on frequency
+
+This approach to keyword extraction is efficient for the current data volume and provides a good foundation for both data analysis and visualization.
