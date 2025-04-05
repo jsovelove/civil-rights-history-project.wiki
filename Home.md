@@ -22,8 +22,6 @@ The platform leverages LLMs to automatically process interview transcripts, extr
 
 ### Development Guides
 - [Installation and Setup](installation-setup): Getting started with local development
-- [Contributing Guidelines](contributing-guidelines): Coding standards, pull request process, and best practices
-- [Testing Guide](testing-guide): How to write and run tests for the application
 
 ### API Reference
 - [Utility Functions](utility-functions): Documentation of shared utility functions
