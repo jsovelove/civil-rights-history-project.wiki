@@ -1,59 +1,48 @@
-# Civil Rights History Project Documentation
+# Civil Rights History Project - Technical Documentation
 
-Welcome to the documentation for the Civil Rights History Project web application. This documentation provides detailed information about the components and pages that make up the application.
+Welcome to the technical documentation for the Civil Rights History Project. This documentation provides in-depth information about the architecture, components, data models, and development patterns used in the application.
 
-## About This Project
+## About the Project
 
-The Civil Rights History Project is a React-based web application powered by Large Language Models (LLMs) for analyzing, exploring, and creating playlists from civil rights oral history interviews from the Library of Congress collection.
+The Civil Rights History Project is a React-based web application powered by Large Language Models (LLMs) for analyzing, exploring, and creating playlists from civil rights oral history interviews from the Library of Congress collection: https://www.loc.gov/collections/civil-rights-history-project
 
-## How To Use This Wiki
+The platform leverages LLMs to automatically process interview transcripts, extracting structured metadata including summaries, timestamps, and keywords. These AI-generated insights power the application's features for keyword-based searching, playlist creation, transcript summarization, and visualizations that help users explore connections between different interviews and topics.
 
-This wiki is organized to help you quickly find the information you need:
+## Documentation Sections
 
-- Use the **sidebar navigation** to browse pages and components
-- Each page includes **cross-references** to related components
-- Component pages list all pages where they're used
+### Architecture
+- [Architecture Overview](architecture-overview): High-level system architecture, component relationships, and data flow
+- [Firebase Integration](firebase-integration): Details on Firebase authentication and Firestore database structure
+- [OpenAI API Integration](openai-integration): Implementation of LLM-powered transcript processing
 
-## Documentation Structure
+### Components & Pages
+- [Component Documentation](component-documentation): Detailed documentation of all UI components
+- [Page Documentation](page-documentation): Documentation of all application pages and their relationships
+- [Node System Documentation](node-system): Information about the flow diagram node system
 
-This documentation is organized into two main sections:
+### Development Guides
+- [Installation and Setup](installation-setup): Getting started with local development
+- [Contributing Guidelines](contributing-guidelines): Coding standards, pull request process, and best practices
+- [Testing Guide](testing-guide): How to write and run tests for the application
 
-### 1. [Pages](Pages)
-
-Documentation for all the main application pages, including:
-* [Home](Pages-Home)
-* [InterviewPlayer](Pages-InterviewPlayer)
-* [ClipPlayer](Pages-ClipPlayer)
-* [ContentDirectory](Pages-ContentDirectory)
-* [PlaylistBuilder](Pages-PlaylistBuilder)
-* [Visualization](Pages-Visualization)
-* [TranscriptSummary](Pages-TranscriptSummary)
-
-Each page documentation includes its purpose, features, and usage patterns.
-
-### 2. [Components](Components)
-
-Documentation for the reusable components that make up the application, including:
-* [Navigation components](Components-Navigation)
-* [Media player components](Components-Media)
-* [Directory components](Components-Directory)
-* [Search components](Components-Search)
-* [Visualization components](Components-Visualization)
-* [Authentication components](Components-Auth)
-
-Each component documentation includes props, usage examples, and related components.
-
-## Technical Overview
-
-This application is built with:
-* React 18+ with hooks and functional components
-* Firebase for database and authentication
-* YouTube API for video playback
-* OpenAI API for transcript processing
-* Visualization libraries (d3.js, Recharts)
-
-For detailed technical implementation, please refer to the GitHub repository.
+### API Reference
+- [Utility Functions](utility-functions): Documentation of shared utility functions
+- [Custom Hooks](custom-hooks): Documentation of React hooks used throughout the application
+- [Context APIs](context-apis): Details of React Context implementations
 
 ## Getting Started
 
-To learn more about how this application is structured and how to use its components, explore the Pages and Components sections of this documentation.
+If you're new to the project, we recommend starting with the following documentation:
+
+1. [Installation and Setup](installation-setup) to get your development environment running
+2. [Architecture Overview](architecture-overview) to understand the system structure
+3. [Component Documentation](component-documentation) to learn about available UI components
+4. [Page Documentation](page-documentation) to see how components are assembled into pages
+
+## Resources
+
+- [GitHub Repository](https://github.com/jsovelove/civil-rights-history-project)
+- [Library of Congress Civil Rights History Project](https://www.loc.gov/collections/civil-rights-history-project)
+- [React Documentation](https://react.dev/)
+- [Firebase Documentation](https://firebase.google.com/docs)
+- [OpenAI API Documentation](https://platform.openai.com/docs/overview)
