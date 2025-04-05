@@ -1,5 +1,5 @@
 ### [Home](Home)
-### [Architecture Overview](Architecture Overview)
+### [Architecture Overview](Architecture-Overview)
 ### Pages
 * [Pages Overview](Pages)
 * [Home Page](Pages-Home)
