@@ -1,5 +1,6 @@
 ### [Home](Home)
 ### [Architecture Overview](Architecture-Overview)
+### [Components](Components)
 ### Pages
 * [Pages Overview](Pages)
 * [Home Page](Pages-Home)
