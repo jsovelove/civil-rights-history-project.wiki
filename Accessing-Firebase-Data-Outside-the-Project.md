@@ -34,10 +34,9 @@ interviewSummaries/
     - documentName: string         // The name of the interview document
     - mainSummary: string          // Overall summary of the interview
     - createdAt: timestamp         // When the summary was created
-    - status: string               // Processing status
     - videoEmbedLink: string       // YouTube embed URL (if available)
-    - userID: string               // ID of the user who created the entry
-    - source: string               // Source of the transcript (e.g., "youtube", "file_upload")
+    - birthday: string             // interviewees birthday
+    - birthplace: string           // interviewees birthplace
 ```
 
 Each interview document contains a subcollection with detailed segments:
