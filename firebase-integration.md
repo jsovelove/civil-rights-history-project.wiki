@@ -428,15 +428,6 @@ try {
 }
 ```
 
-## Best Practices
-
-1. **Security First**: Always implement proper security rules
-2. **Batched Writes**: Use batched writes for multiple document updates
-3. **Query Efficiency**: Structure queries to minimize read operations
-4. **Hierarchical Data**: Use document references instead of deep nesting
-5. **Offline Support**: Enable offline persistence for better user experience
-6. **Error Handling**: Implement comprehensive error handling
-
 ## Related Documentation
 
 - [Authentication](authentication): Detailed authentication documentation
