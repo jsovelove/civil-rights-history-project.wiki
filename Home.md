@@ -22,7 +22,7 @@ The platform leverages LLMs to automatically process interview transcripts, extr
 
 ### Development Guides
 - [Installation and Setup](installation-setup): Getting started with local development
-
+- [Accessing Firebase Data Outside the Project](Accessing-Firebase-Data-Outside-the-Project): How to use the data
 ### API Reference
 - [Utility Functions](utility-functions): Documentation of shared utility functions
 - [Custom Hooks](custom-hooks): Documentation of React hooks used throughout the application
