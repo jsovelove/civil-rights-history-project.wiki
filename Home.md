@@ -34,8 +34,8 @@ If you're new to the project, we recommend starting with the following documenta
 
 1. [Installation and Setup](installation-setup) to get your development environment running
 2. [Architecture Overview](architecture-overview) to understand the system structure
-3. [Component Documentation](component-documentation) to learn about available UI components
-4. [Page Documentation](page-documentation) to see how components are assembled into pages
+3. [Component Documentation](components) to learn about available UI components
+4. [Page Documentation](pages) to see how components are assembled into pages
 
 ## Resources
 
